@@ -1,0 +1,3 @@
+-- v134: ezb_grant_supervisor also lets a "timesheet manager" (a contributor login listed in the company's
+-- settings tsManagers) give supervisor logins for that company. Applied to the Seoul project on 14/11/2026;
+-- copy the live function definition when moving to a new database.

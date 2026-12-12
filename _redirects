@@ -1,0 +1,4 @@
+/release/*  /index.html  404!
+/supabase-setup/*  /index.html  404!
+/.well-known/assetlinks.json   /assetlinks.json   200
+/*    /index.html   200

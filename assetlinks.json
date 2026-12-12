@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.netlify.teal_trifle_787dcb.twa",
+      "sha256_cert_fingerprints": [
+        "B6:4B:F5:07:B0:71:F3:3B:42:D5:24:1F:A9:68:DE:58:DF:12:13:25:BF:8D:AA:0A:7A:9C:26:4D:FB:12:8B:4E"
+      ]
+    }
+  }
+]

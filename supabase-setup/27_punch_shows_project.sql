@@ -1,0 +1,4 @@
+-- v131: ezb_punch also returns the labourer's assigned project, project head and supervisor
+-- (from the company settings projTeam: { "<project id>": { head, supervisor, supervisorName, labourers: [ids] } }).
+-- Already applied to the Seoul project on 14/11/2026. Re-run only on a new database (e.g. the Mumbai move):
+-- after the base punch SQL, run the same DO block used then (adds v_team lookup and 'project', 'projectHead', 'supervisor' to the result).
